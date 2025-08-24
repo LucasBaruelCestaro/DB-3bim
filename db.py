@@ -3,7 +3,7 @@ import mysql.connector
 def conectar():
     return mysql.connector.connect(
         host='localhost',
-        user='master',   #ALGUEM LEMBRA DE MUDAR ESSA MERDA PRA root. EU NO TO UBUNTU E TIVE QUE ESTUPRAR UMA MAIN PRA CONECTAR ESSA MERDA. ODEIO O UBUNTU     
+        user='master',   #ALGUEM LEMBRA DE MUDAR ISSO PRA root.    
         password='',         
         database='ashasha'
     )
